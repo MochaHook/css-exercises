@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+.left{
+    background-color: #000;
+    color: #fff;
+}
+
+.right{
+    background-color: hsl(50 100 50);
+    color: #000;
+}
+
+.left, .right {
+    font-size: 28px;
+    font-family: "Times New Roman", Helvetica, sans-serif;
+}
