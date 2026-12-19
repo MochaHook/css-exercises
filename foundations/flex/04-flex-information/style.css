@@ -1,5 +1,9 @@
 body {
   font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 8px;
 }
 
 img {
@@ -11,6 +15,28 @@ img {
   font-size: 36px;
   font-weight: 900;
 }
+
+/* gotta figure out everything below */
+
+.row {
+  margin-top: 32px;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: flex-start;
+  /* align-content: flex-start; */
+  align-items: center;
+  gap: 0 52px;
+  height: 400px;
+  flex: 0 1;
+}
+
+img, .text {
+  /* flex: 0 1; */
+  width: 200px;
+  height: auto;
+  }
+
+
 
 /* do not edit this footer */
 .footer {
